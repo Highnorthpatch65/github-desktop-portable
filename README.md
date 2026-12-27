@@ -62,3 +62,4 @@ Set up your Git identity (user name and email) in Options on day one, and pick t
 Github Desktop Portable is a portable build of GitHub Desktop. GitHub and GitHub Desktop are trademarks of GitHub, Inc. This project is not affiliated with or endorsed by GitHub. Behavior can vary by build and Git version on Windows 10 or 11.
 
 <!-- m:839243a9b2 -->
+
